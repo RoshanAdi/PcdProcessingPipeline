@@ -10,20 +10,19 @@ It is part of the study presented in:
 
 ## 📂 Repository Structure
 
-.
-├── downsampledBase/          # Downsampled point clouds
-├── images_of_outliers/       # Plots of detected outliers
-├── initTransformation/       # Initial transformation matrices
-├── objects/                  # Input object data
-├── plots/                    # Statistical and evaluation plots
-├── preProcessPcd/            # Pre-processed point clouds
-├── stls/                     # STL models for generating point clouds
-├── ScreenCamera_*.json       # Camera parameter configuration files
-├── calStat.py                # Statistical analysis script
-├── calculated_stats.csv      # Output from statistical calculations
-├── icpRegistration.py        # Iterative Closest Point (ICP) registration
-├── noiseCal.py               # Noise analysis script
-├── registration_results.csv  # Output from ICP registration
+- `downsampledBase/` – Downsampled point clouds
+- `images_of_outliers/` – Plots of detected outliers
+- `initTransformation/` – Initial transformation matrices
+- `objects/` – Input object data
+- `plots/` – Statistical and evaluation plots
+- `preProcessPcd/` – Pre-processed point clouds
+- `stls/` – STL models for generating point clouds
+- `ScreenCamera_*.json` – Camera parameter configuration files
+- `calStat.py` – Statistical analysis script
+- `calculated_stats.csv` – Output from statistical calculations
+- `icpRegistration.py` – Iterative Closest Point (ICP) registration
+- `noiseCal.py` – Noise analysis script
+- `registration_results.csv` – Output from ICP registration
 
 ---
 
