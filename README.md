@@ -41,7 +41,7 @@ It is part of the study presented in:
 ## ⚙️ Installation
 
 Clone this repository:
-git clone https://github.com/yourusername/your-repo-name.git
+git clone https://github.com/RoshanAdi/PcdProcessingPipeline.git
 
 
 Install dependencies:
